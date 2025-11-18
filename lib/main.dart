@@ -30,5 +30,4 @@ class RickAndMortyApp extends StatelessWidget {
     );
   }
 
-
 }
