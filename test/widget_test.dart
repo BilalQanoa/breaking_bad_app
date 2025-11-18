@@ -5,26 +5,41 @@
 // gestures. You can also use WidgetTester to find child widgets in the widget
 // tree, read text, and verify that the values of widget properties are correct.
 
+import 'dart:io';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:hive/hive.dart';
 
 import 'package:flutter_breaking/main.dart';
+import 'package:flutter_breaking/src/core/constants/storage_keys.dart';
+import 'package:flutter_breaking/src/core/di/service_locator.dart';
+import 'package:flutter_breaking/src/data/models/character_model.dart';
+import 'package:flutter_breaking/src/data/models/location_model.dart';
 
 void main() {
-  testWidgets('Counter increments smoke test', (WidgetTester tester) async {
-    // Build our app and trigger a frame.
-    await tester.pumpWidget(const BreakingBadApp());
+  TestWidgetsFlutterBinding.ensureInitialized();
 
-    // Verify that our counter starts at 0.
-    expect(find.text('0'), findsOneWidget);
-    expect(find.text('1'), findsNothing);
+  setUpAll(() async {
+    final tempDir = await Directory.systemTemp.createTemp('hive_test');
+    Hive.init(tempDir.path);
+    Hive.registerAdapter(CharacterLocationModelAdapter());
+    Hive.registerAdapter(CharacterModelAdapter());
+    await Hive.openBox<CharacterModel>(StorageKeys.favorites);
+    await Hive.openBox(StorageKeys.settings);
+    await sl.reset();
+    await setupServiceLocator();
+  });
 
-    // Tap the '+' icon and trigger a frame.
-    await tester.tap(find.byIcon(Icons.add));
-    await tester.pump();
+  tearDownAll(() async {
+    await sl.reset();
+    await Hive.deleteFromDisk();
+  });
 
-    // Verify that our counter has incremented.
-    expect(find.text('0'), findsNothing);
-    expect(find.text('1'), findsOneWidget);
+  testWidgets('App renders material shell', (WidgetTester tester) async {
+    await tester.pumpWidget(const RickAndMortyApp());
+    await tester.pumpAndSettle();
+
+    expect(find.byType(MaterialApp), findsOneWidget);
   });
 }
