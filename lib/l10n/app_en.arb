@@ -1,0 +1,65 @@
+{
+  "@@locale": "en",
+  "appTitle": "Rick & Morty",
+  "splashTitle": "Rick & Morty",
+  "onboardingSlide1Title": "Explore the Multiverse",
+  "onboardingSlide1Body": "Browse every Rick and Morty character with fast infinite scrolling.",
+  "onboardingSlide2Title": "Search Instantly",
+  "onboardingSlide2Body": "Use the adaptive search bar to find characters in real time.",
+  "onboardingSlide3Title": "Save Favorites",
+  "onboardingSlide3Body": "Keep your favorite characters synced locally across sessions.",
+  "onboardingSkip": "Skip",
+  "onboardingNext": "Next",
+  "onboardingGetStarted": "Get Started",
+  "homeTitle": "Characters",
+  "favoritesTitle": "Favorites",
+  "searchHint": "Search characters",
+  "charactersEmptyMessage": "Characters will appear soon. Pull to refresh.",
+  "searchEmptyMessage": "No characters match “{query}”. Try another name.",
+  "@searchEmptyMessage": {
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
+  "retry": "Retry",
+  "favoritesButtonLabel": "Favorites",
+  "favoritesEmptyMessage": "No favorites yet",
+  "browseCharacters": "Browse characters",
+  "detailsStatus": "Status",
+  "detailsSpecies": "Species",
+  "detailsGender": "Gender",
+  "detailsOrigin": "Origin",
+  "detailsLocation": "Location",
+  "detailsEpisodes": "Episodes",
+  "detailsAddFavorite": "Add to Favorites",
+  "detailsRemoveFavorite": "Remove Favorite",
+  "detailsShareTooltip": "Share character",
+  "shareCharacter": "Check out {name} on Rick & Morty: {link}",
+  "@shareCharacter": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "link": {
+        "type": "String"
+      }
+    }
+  },
+  "errorGeneric": "Something went wrong",
+  "searchClearAction": "Clear search",
+  "drawerTitle": "Preferences",
+  "drawerTheme": "Theme",
+  "drawerThemeSystem": "System default",
+  "drawerThemeLight": "Light",
+  "drawerThemeDark": "Dark",
+  "drawerLanguage": "Language",
+  "drawerLanguageSystem": "Match system",
+  "drawerLanguageEnglish": "English",
+  "drawerLanguageArabic": "Arabic",
+  "drawerDescription": "Personalize your experience",
+  "favoritesRemoveTooltip": "Remove from favorites",
+  "homeSearchLoading": "Searching…"
+}
+

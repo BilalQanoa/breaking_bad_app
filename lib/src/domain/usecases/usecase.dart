@@ -1,0 +1,18 @@
+import 'package:equatable/equatable.dart';
+
+abstract class UseCase<Result, Params> {
+  Future<Result> call(Params params);
+}
+
+abstract class StreamUseCase<Result, Params> {
+  Stream<Result> call(Params params);
+}
+
+class NoParams extends Equatable {
+  const NoParams();
+
+  @override
+  List<Object?> get props => [];
+}
+
+

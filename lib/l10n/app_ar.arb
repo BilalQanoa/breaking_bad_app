@@ -1,0 +1,65 @@
+{
+  "@@locale": "ar",
+  "appTitle": "ريك ومورتي",
+  "splashTitle": "ريك ومورتي",
+  "onboardingSlide1Title": "استكشف الكون المتعدد",
+  "onboardingSlide1Body": "استعرض جميع شخصيات ريك ومورتي مع تمرير لانهائي سريع.",
+  "onboardingSlide2Title": "ابحث فوراً",
+  "onboardingSlide2Body": "استخدم شريط البحث الذكي للعثور على الشخصيات لحظياً.",
+  "onboardingSlide3Title": "احفظ المفضلة",
+  "onboardingSlide3Body": "احتفظ بشخصياتك المفضلة محلياً ومتزامنة بين الجلسات.",
+  "onboardingSkip": "تخطٍ",
+  "onboardingNext": "التالي",
+  "onboardingGetStarted": "ابدأ الآن",
+  "homeTitle": "الشخصيات",
+  "favoritesTitle": "المفضلة",
+  "searchHint": "ابحث عن شخصية",
+  "charactersEmptyMessage": "ستظهر الشخصيات قريباً. اسحب للتحديث.",
+  "searchEmptyMessage": "لا توجد شخصيات تطابق \"{query}\". جرّب اسماً آخر.",
+  "@searchEmptyMessage": {
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
+  "retry": "إعادة المحاولة",
+  "favoritesButtonLabel": "المفضلة",
+  "favoritesEmptyMessage": "لا توجد عناصر في المفضلة بعد",
+  "browseCharacters": "استعرض الشخصيات",
+  "detailsStatus": "الحالة",
+  "detailsSpecies": "النوع",
+  "detailsGender": "الجنس",
+  "detailsOrigin": "الموطن",
+  "detailsLocation": "المكان",
+  "detailsEpisodes": "عدد الحلقات",
+  "detailsAddFavorite": "إضافة إلى المفضلة",
+  "detailsRemoveFavorite": "إزالة من المفضلة",
+  "detailsShareTooltip": "مشاركة الشخصية",
+  "shareCharacter": "اطلع على {name} في ريك ومورتي: {link}",
+  "@shareCharacter": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "link": {
+        "type": "String"
+      }
+    }
+  },
+  "errorGeneric": "حدث خطأ ما",
+  "searchClearAction": "مسح البحث",
+  "drawerTitle": "التفضيلات",
+  "drawerTheme": "السمة",
+  "drawerThemeSystem": "حسب النظام",
+  "drawerThemeLight": "فاتح",
+  "drawerThemeDark": "داكن",
+  "drawerLanguage": "اللغة",
+  "drawerLanguageSystem": "مطابقة للنظام",
+  "drawerLanguageEnglish": "الإنجليزية",
+  "drawerLanguageArabic": "العربية",
+  "drawerDescription": "خصّص تجربتك",
+  "favoritesRemoveTooltip": "إزالة من المفضلة",
+  "homeSearchLoading": "جاري البحث…"
+}
+
