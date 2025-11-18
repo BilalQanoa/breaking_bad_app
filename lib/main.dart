@@ -29,5 +29,4 @@ class RickAndMortyApp extends StatelessWidget {
       builder: (_, __) => const App(),
     );
   }
-
 }
